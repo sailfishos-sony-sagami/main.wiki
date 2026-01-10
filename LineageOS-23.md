@@ -31,7 +31,7 @@ breakfast pdx215
 
 ### Extract Proprietary BLOBs
 
-The binary files can be extracted from one of the official builds. Simply download one of the builds from (https://download.lineageos.org/devices/pdx215/builds)[here] and follow the (https://wiki.lineageos.org/extracting_blobs_from_zips_manually)[official guide].
+The binary files can be extracted from one of the official builds. Simply download one of the builds from [here](https://download.lineageos.org/devices/pdx215/builds) and follow the [official guide](https://wiki.lineageos.org/extracting_blobs_from_zips_manually).
 
 ### Start the Build
 
