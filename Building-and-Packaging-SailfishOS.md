@@ -61,3 +61,23 @@ breakfast pdx215 userdebug
 # build hybris-hal, kernel, and droidmedia
 make -j$(nproc --all) hybris-hal droidmedia
 ```
+
+## Build the packages
+
+First install the SDK targets according to the official HADK guide.
+Note about `hybris-updater-script`: Since we do not define a boot partition, building hybris-boot can throw a warning that it is skipping the `hybris-updater-script` target. This is ok, we just have to fake it so that we can build the RPM package.
+
+```shell
+# PLATFORM SDK
+
+# Workaround for not defining a boot partition in fstab
+touch ./out/target/product/pdx215/hybris-updater-script
+
+cd $ANDROID_ROOT
+
+rpm/dhd/helpers/build_packages.sh --droid-hal
+rpm/dhd/helpers/build_packages.sh --configs
+rpm/dhd/helpers/build_packages.sh --mw
+rpm/dhd/helpers/build_packages.sh --gg
+rpm/dhd/helpers/build_packages.sh --version
+```
