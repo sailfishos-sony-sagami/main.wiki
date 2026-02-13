@@ -27,6 +27,8 @@ cd -
 
 ## Download/Sync the sources
 ```shell
+HABUILD_SDK $
+
 # Sync sources
 repo sync
 
