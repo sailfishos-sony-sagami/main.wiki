@@ -16,7 +16,7 @@ podman run --rm -it -v `pwd`:/android:Z android-build-env:latest
 From inside the android build environment we have to initialize the repo and download the LineageOS 21 source code.
 
 ```
-repo init -u https://github.com/LineageOS/android.git -b lineage-23.0 --git-lfs --no-clone-bundle
+repo init -u https://github.com/LineageOS/android.git -b lineage-21.0 --git-lfs --no-clone-bundle
 
 # This may take a while ...
 repo sync
