@@ -24,3 +24,38 @@ cd .repo
 git clone https://github.com/sailfishos-sony-sagami/local_manifests.git
 cd -
 ```
+
+## Download/Sync the sources
+```shell
+# Sync sources
+repo sync
+
+# Set environment
+source build/envsetup.sh
+
+# Apply Hybris patches
+hybris-patches/apply-patches.sh --mb
+```
+
+## Build hybris-hal and droidmedia
+```shell
+HABUILD_SDK $
+
+cd $ANDROID_ROOT
+
+# setup environment
+source build/envsetup.sh
+
+# remove out to rebuild without additional android bits
+# pulled by some services below (miniaudiopolicyservice)
+rm -rf out
+
+source build/envsetup.sh
+export USE_CCACHE=1
+
+# init build environment
+breakfast pdx215 userdebug
+
+# build hybris-hal, kernel, and droidmedia
+make -j$(nproc --all) hybris-hal droidmedia
+```
