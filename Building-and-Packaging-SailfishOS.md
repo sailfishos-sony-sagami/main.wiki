@@ -17,7 +17,8 @@ HABUILD_SDK $
 
 cd $ANDROID_ROOT
 
-repo init -u https://github.com/LineageOS/android.git -b lineage-21.0
+repo init -u https://github.com/LineageOS/android.git --depth=1 -b lineage-21.0
+repo sync --depth=1
 
 # Add local manifests
 cd .repo
