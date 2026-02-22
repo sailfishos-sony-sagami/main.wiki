@@ -33,7 +33,7 @@ HABUILD_SDK $
 repo sync
 
 # If the device submodules are not checked out
-repo forall -c 'git submodule update --init --recursive'
+repo sync --fetch-submodules
 
 # Set environment
 source build/envsetup.sh
