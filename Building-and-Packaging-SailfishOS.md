@@ -39,7 +39,7 @@ repo sync --fetch-submodules
 source build/envsetup.sh
 
 # Apply Hybris patches
-hybris-patches/apply-patches.sh --mb
+hybris-patches/apply-patches.sh --all
 ```
 
 ## Build hybris-hal and droidmedia
