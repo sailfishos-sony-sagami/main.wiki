@@ -17,7 +17,7 @@ HABUILD_SDK $
 
 cd $ANDROID_ROOT
 
-repo init -u https://github.com/LineageOS/android.git --depth=1 -b lineage-21.0
+repo init -u https://github.com/mer-hybris/android.git -b hybris-21.0 --git-lfs
 
 # Add local manifests
 cd .repo
